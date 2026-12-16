@@ -1,0 +1,31 @@
+order_id,order_date,product_name,category,quantity,unit_price,discount_percent,payment_method,city,customer_age,order_status,gross_amount,discount_amount,net_amount
+1,2026-02-01,Smartphone,Electronics,1,15999.0,10.0,UPI,Hyderabad,22,Delivered,15999.0,1599.9,14399.1
+2,2026-02-02,Cotton T-Shirt,Fashion,2,599.0,5.0,Card,Pune,25,Delivered,1198.0,59.9,1138.1
+3,2026-02-03,Wireless Earbuds,Electronics,1,2499.0,15.0,UPI,Delhi,29,Shipped,2499.0,374.85,2124.15
+4,2026-02-04,Kitchen Storage Set,Home,2,899.0,0.0,Cash,Mumbai,34,Delivered,1798.0,0.0,1798.0
+5,2026-02-05,Running Shoes,Fashion,1,2999.0,10.0,Card,Bangalore,23,Delivered,2999.0,299.9,2699.1
+6,2026-02-06,Notebook Pack,Books,3,249.0,5.0,UPI,Chennai,20,Processing,747.0,37.35,709.65
+7,2026-02-07,Laptop,Electronics,1,52999.0,8.0,Net Banking,Hyderabad,31,Delivered,52999.0,4239.92,48759.08
+8,2026-02-08,Backpack,Fashion,1,1499.0,10.0,UPI,Pune,27,Cancelled,1499.0,149.9,1349.1
+9,2026-02-09,Coffee Maker,Home,1,3499.0,12.0,Card,Delhi,38,Delivered,3499.0,419.88,3079.12
+10,2026-02-10,Python Programming,Books,2,699.0,0.0,Cash,Mumbai,24,Shipped,1398.0,0.0,1398.0
+11,2026-02-11,Smart Watch,Electronics,1,4999.0,10.0,UPI,Bangalore,28,Delivered,4999.0,499.9,4499.1
+12,2026-02-12,Jeans,Fashion,2,1799.0,15.0,Card,Chennai,26,Delivered,3598.0,539.7,3058.3
+13,2026-02-13,Desk Lamp,Home,2,799.0,5.0,Net Banking,Hyderabad,33,Processing,1598.0,79.9,1518.1
+14,2026-02-14,Data Structures,Books,1,899.0,5.0,UPI,Pune,21,Delivered,899.0,44.95,854.05
+15,2026-02-15,Bluetooth Speaker,Electronics,1,2199.0,0.0,Card,Delhi,30,Returned,2199.0,0.0,2199.0
+16,2026-02-16,Water Bottle,Home,3,399.0,5.0,Cash,Mumbai,36,Delivered,1197.0,59.85,1137.15
+17,2026-02-17,Formal Shirt,Fashion,1,1299.0,10.0,UPI,Bangalore,32,Shipped,1299.0,129.9,1169.1
+18,2026-02-18,Database Systems,Books,2,749.0,0.0,Card,Chennai,23,Delivered,1498.0,0.0,1498.0
+19,2026-02-19,Tablet,Electronics,1,18999.0,7.0,Net Banking,Hyderabad,27,Delivered,18999.0,1329.93,17669.07
+20,2026-02-20,Bedsheet Set,Home,1,1599.0,10.0,UPI,Pune,41,Cancelled,1599.0,159.9,1439.1
+21,2026-02-21,Sports Shoes,Fashion,1,2499.0,5.0,Card,Delhi,24,Delivered,2499.0,124.95,2374.05
+22,2026-02-22,Novel Collection,Books,3,399.0,10.0,Cash,Mumbai,35,Shipped,1197.0,119.7,1077.3
+23,2026-02-23,Power Bank,Electronics,2,1199.0,5.0,UPI,Bangalore,29,Delivered,2398.0,119.9,2278.1
+24,2026-02-24,Wall Clock,Home,1,999.0,0.0,Card,Chennai,45,Returned,999.0,0.0,999.0
+25,2026-02-25,Winter Jacket,Fashion,1,3999.0,20.0,Net Banking,Hyderabad,26,Delivered,3999.0,799.8,3199.2
+26,2026-02-26,SQL Guide,Books,2,599.0,5.0,UPI,Pune,22,Processing,1198.0,59.9,1138.1
+27,2026-02-27,Gaming Mouse,Electronics,1,1799.0,10.0,Card,Delhi,25,Delivered,1799.0,179.9,1619.1
+28,2026-02-28,Dinner Set,Home,1,2299.0,15.0,Cash,Mumbai,39,Shipped,2299.0,344.85,1954.15
+29,2026-03-01,Sunglasses,Fashion,2,899.0,5.0,UPI,Bangalore,28,Delivered,1798.0,89.9,1708.1
+30,2026-03-02,Operating Systems,Books,1,799.0,0.0,Card,Chennai,21,Delivered,799.0,0.0,799.0
